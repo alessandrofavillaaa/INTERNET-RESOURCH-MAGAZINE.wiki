@@ -1,0 +1,1 @@
+Welcome to the INTERNET-RESOURCH-MAGAZINE wiki!
